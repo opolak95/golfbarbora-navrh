@@ -168,7 +168,7 @@ p { margin: 0 0 1em; }
 
 /* stav místa */
 .stav { padding: 44px 0 52px; border-bottom: 1px solid var(--line); background: rgba(241, 242, 237, .9); }
-.stav .obal { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px 64px; align-items: end; }
+.stav .obal { display: grid; grid-template-columns: minmax(min(100%, 19rem), 1fr) auto; gap: 24px 64px; align-items: end; }
 .stav h2 { font-size: clamp(1.6rem, 2.8vw, 2.3rem); font-weight: 400; }
 .stav .text { margin-top: 12px; color: var(--ink-2); max-width: 34em; }
 .provoz { display: grid; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
@@ -561,6 +561,10 @@ dialog.plan form { display: flex; justify-content: space-between; align-items: c
   .pat-hlavni { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .pat-recepce { grid-column: 1 / -1; }
 }
+@media (max-width: 1399px) {
+  .stav .obal { grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .recepce > span { flex-basis: 100%; margin-top: 12px; }
+}
 @media (max-width: 860px) {
   .stav .obal, .hriste-uvod, .ceny, .restaurace .obal, .kontakt .obal { grid-template-columns: minmax(0, 1fr); }
   .stav .obal { align-items: start; }
@@ -609,7 +613,7 @@ dialog.plan form { display: flex; justify-content: space-between; align-items: c
   .paticka { padding: 56px 0 40px; }
   .pat-hlavni { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px 24px; padding-bottom: 36px; }
   .pat-odkazy { gap: 0 22px; }
-  .mapa .stitek { font-size: .72rem; }
+  .mapa .stitek { font-size: .75rem; }
 }
 @media (max-width: 360px) {
   .hlava-in { gap: 12px; }
@@ -970,7 +974,7 @@ dialog.plan form { display: flex; justify-content: space-between; align-items: c
       </figure>
       <div>
         <h2 class="nadpis-m" id="kontakt-h">Cesta a&nbsp;kontakt</h2>
-        <address class="adresa">Golf Resort Barbora<br>Oldřichov 226<br>417&nbsp;24 Jeníkov</address>
+        <address class="adresa">Golf Resort Barbora<br>Oldřichov 226<br>417&nbsp;24&nbsp;Jeníkov</address>
         <p class="udaj">GPS 50.6383839 N, 13.7463183 E</p>
         <ul class="vzdalenosti num">
           <li><b>Teplice</b> 5&nbsp;km</li>
@@ -1077,7 +1081,7 @@ dialog.plan form { display: flex; justify-content: space-between; align-items: c
       </nav>
       <div class="pat-klub">
         <h2>Klub</h2>
-        <p>BARBORA GC spolek<br>U&nbsp;Císařských lázní 368/7<br>415&nbsp;01 Teplice<br><span class="num">IČO&nbsp;269&nbsp;89&nbsp;999</span></p>
+        <p>BARBORA GC spolek<br>U&nbsp;Císařských lázní&nbsp;368/7<br>415&nbsp;01&nbsp;Teplice<br><span class="num">IČO&nbsp;269&nbsp;89&nbsp;999</span></p>
       </div>
     </div>
     <div class="pat-pravni">
@@ -1087,7 +1091,7 @@ dialog.plan form { display: flex; justify-content: space-between; align-items: c
         <li><a href="pravni/cookies.html">Cookies</a></li>
         <li><a href="pravni/cookies.html#nastaveni" data-cookies-nastaveni>Nastavení cookies</a></li>
       </ul>
-      <p class="pat-firma num">© 2026 GOLF RESORT BARBORA a.s. <span>· Oldřichov 226, 417&nbsp;24 Jeníkov</span> <span>· IČO&nbsp;254&nbsp;92&nbsp;403</span> · zapsaná v&nbsp;obchodním rejstříku vedeném Krajským soudem v&nbsp;Ústí nad Labem, <span>oddíl&nbsp;B, vložka&nbsp;2257</span></p>
+      <p class="pat-firma num">© 2026 GOLF RESORT BARBORA a.s.&nbsp;· <span>Oldřichov 226, 417&nbsp;24&nbsp;Jeníkov</span>&nbsp;· <span>IČO&nbsp;254&nbsp;92&nbsp;403</span>&nbsp;· zapsaná v&nbsp;obchodním rejstříku vedeném Krajským soudem v&nbsp;Ústí nad Labem, <span>oddíl&nbsp;B, vložka&nbsp;2257</span></p>
       <p class="pat-cuzk">Ortofoto a&nbsp;výškopis © ČÚZK, 2025 (<a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>), upraveno. Silnice, železnice a&nbsp;polohy obcí © přispěvatelé <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</p>
       <p class="pat-autor">Web vytvořil <a href="https://cloudylake.io">cloudylake.io</a>.</p>
     </div>
