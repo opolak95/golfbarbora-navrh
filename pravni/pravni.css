@@ -1,0 +1,109 @@
+/* Právní stránky: stejné písmo, barvy a vrstevnice jako hlavní stránka (src/a-original.html), sazba pro dlouhé čtení. */
+@font-face { font-family: "Red Hat Display"; font-style: normal; font-weight: 300 600; font-display: swap;
+  src: url(pismo/red-hat-display-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Red Hat Display"; font-style: normal; font-weight: 300 600; font-display: swap;
+  src: url(pismo/red-hat-display-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+:root {
+  --ink: #14211a; --ink-2: #3f4f45; --paper: #f1f2ed; --paper-2: #e4e8df; --forest: #13241b; --mist: #e8efe9;
+  --act: #1d4a33; --act-hover: #153a27; --line: rgba(20, 33, 26, .14);
+  --sans: "Red Hat Display", "Segoe UI", sans-serif; --pad: clamp(20px, 5vw, 72px); --max: 1320px;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 24px; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 18px/1.6 var(--sans); }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+h1, h2, h3 { font-weight: 400; letter-spacing: -.015em; line-height: 1.12; margin: 0; }
+p { margin: 0 0 1em; }
+.num { font-variant-numeric: tabular-nums lining-nums; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skok:focus { position: fixed; z-index: 50; left: 16px; top: 16px; width: auto; height: auto; clip: auto; padding: 12px 18px; background: var(--paper); color: var(--ink); }
+/* fokus jako na hlavní stránce: tmavý obrys s bílým lemem, žlutý jen v tmavé patičce */
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; box-shadow: 0 0 0 3px #fff; border-radius: 2px; }
+/* zástupný text návrhu: zvýrazněný jako poznámka, aby nevypadal jako odkaz */
+.zt { background: rgba(227, 179, 65, .32); border-radius: 2px; padding: 0 .12em; -webkit-box-decoration-break: clone; box-decoration-break: clone; cursor: help; }
+.obal { max-width: calc(var(--max) + 2 * var(--pad)); margin: 0 auto; padding: 0 var(--pad); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid currentColor;
+  font: 500 1rem/1 var(--sans); text-decoration: none; background: transparent; color: inherit; cursor: pointer; }
+.btn:hover { background: rgba(20, 33, 26, .07); }
+.btn-hl { background: var(--act); border-color: var(--act); color: #fff; }
+.btn-hl:hover { background: var(--act-hover); }
+
+/* hlavička */
+.hlava-p { border-bottom: 1px solid var(--line); background: rgba(241, 242, 237, .96); position: relative; z-index: 2; }
+.hlava-p-in { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; padding-top: 12px; padding-bottom: 12px; }
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; min-height: 48px; margin-right: auto; }
+.logo img { width: 52px; height: auto; }
+.logo span { font-weight: 500; font-size: 1.02rem; line-height: 1.1; letter-spacing: .01em; }
+.hlava-p ul { display: flex; flex-wrap: wrap; gap: 0 22px; margin: 0; padding: 0; list-style: none; }
+.hlava-p ul a { display: inline-flex; align-items: center; min-height: 44px; font-size: .95rem; text-decoration: none; border-bottom: 1px solid transparent; }
+.hlava-p ul a:hover, .hlava-p ul a[aria-current] { border-bottom-color: currentColor; }
+.hlava-p ul a[aria-current] { font-weight: 500; }
+
+/* text */
+.pravni { position: relative; isolation: isolate; overflow: hidden; overflow: clip; padding: clamp(56px, 9vw, 120px) 0 clamp(72px, 10vw, 140px); }
+.vrstevnice { position: absolute; z-index: -1; top: 0; left: 50%; width: 2500px; min-width: 100%; max-width: none; height: auto; transform: translateX(-50%); pointer-events: none; opacity: .5;
+  -webkit-mask-image: linear-gradient(#000 0, rgba(0, 0, 0, .15) 900px); mask-image: linear-gradient(#000 0, rgba(0, 0, 0, .15) 900px); }
+.pravni-uvod { max-width: 46rem; margin-bottom: clamp(40px, 6vw, 72px); }
+.pravni h1 { font-size: clamp(2.5rem, 5.6vw, 4.6rem); font-weight: 400; letter-spacing: -.025em; text-wrap: balance; }
+.perex { margin: 22px 0 0; font-size: clamp(1.12rem, 1.5vw, 1.3rem); color: var(--ink-2); max-width: 34em; }
+.platnost { margin-top: 18px; font-size: .95rem; color: var(--ink-2); }
+.pravni-telo { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 44rem); gap: 40px clamp(40px, 6vw, 96px); align-items: start; }
+.obsah-str { position: sticky; top: 24px; font-size: .95rem; }
+.obsah-str h2 { font-size: .95rem; font-weight: 500; letter-spacing: 0; margin-bottom: 6px; }
+.obsah-str ol { margin: 0; padding: 0; list-style: none; }
+.obsah-str a { display: flex; align-items: center; min-height: 40px; text-decoration: none; color: var(--ink-2); border-bottom: 1px solid transparent; }
+.obsah-str a:hover { color: var(--ink); }
+.text > section { padding-top: 8px; margin-bottom: clamp(44px, 6vw, 72px); }
+.text h2 { font-size: clamp(1.6rem, 2.6vw, 2.15rem); margin-bottom: 18px; text-wrap: balance; }
+.text h3 { font-size: 1.15rem; font-weight: 500; letter-spacing: 0; margin: 28px 0 8px; }
+.text ul, .text ol { margin: 0 0 1em; padding-left: 1.2em; }
+.text li { margin-bottom: .4em; }
+.text li::marker { color: var(--ink-2); }
+.subjekt { margin: 0 0 22px; font-style: normal; }
+.subjekt b { font-weight: 500; font-size: 1.1rem; }
+.odkazy-ven { list-style: none; padding: 0 !important; display: grid; gap: 2px; }
+.odkazy-ven a { display: inline-flex; align-items: center; min-height: 44px; }
+.odkazy-ven a::after { content: "\2197"; font-size: .85em; margin-left: .35em; text-decoration: none; }
+
+/* zástupný text pro klub: výrazný, aby se nedal přehlédnout ani omylem zveřejnit */
+.dk { background: #f6e3a1; color: #3a2e05; border-radius: 3px; padding: .05em .3em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+p.dk, div.dk { display: block; padding: 14px 18px; border-radius: 6px; font-size: .95rem; }
+
+/* seznam cookies: na úzkém okně se řádky skládají pod sebe */
+.cookies { width: 100%; border-collapse: collapse; margin: 6px 0 22px; font-size: .95rem; }
+.cookies caption { text-align: left; font-weight: 500; padding-bottom: 6px; }
+.cookies th, .cookies td { text-align: left; vertical-align: top; padding: 12px 16px 12px 0; border-bottom: 1px solid var(--line); }
+.cookies th { font-weight: 500; font-size: .88rem; color: var(--ink-2); }
+.cookies code { font: 500 .92em/1.3 ui-monospace, "SFMono-Regular", Menlo, monospace; overflow-wrap: anywhere; }
+
+/* patička */
+.paticka { background: var(--forest); color: rgba(232, 239, 233, .84); padding: 28px 0 36px; font-size: .95rem; }
+.paticka ul { display: flex; flex-wrap: wrap; gap: 0 28px; margin: 0; padding: 0; list-style: none; color: var(--mist); }
+.paticka a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.paticka a:hover { text-decoration: underline; }
+.paticka a[aria-current] { text-decoration: underline; }
+.pat-firma { margin: 6px 0 0; max-width: 64em; font-size: .85rem; color: rgba(232, 239, 233, .74); }
+.pat-firma span { white-space: nowrap; }
+.paticka :focus-visible { outline-color: #f6d27a; box-shadow: none; }
+
+@media (max-width: 1040px) {
+  .pravni-telo { grid-template-columns: minmax(0, 44rem); }
+  .obsah-str { position: static; }
+  .obsah-str ol { display: flex; flex-wrap: wrap; gap: 0 20px; }
+}
+@media (max-width: 760px) {
+  body { font-size: 17px; }
+  .hlava-p ul { order: 3; width: 100%; gap: 0 18px; }
+  .hlava-p .btn { min-height: 44px; padding: 0 16px; font-size: .92rem; }
+  .cookies thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .cookies, .cookies tbody, .cookies tr, .cookies td { display: block; }
+  .cookies tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .cookies td { border: 0; padding: 2px 0; }
+  .cookies td::before { content: attr(data-k) ": "; color: var(--ink-2); }
+  .cookies td:first-child::before { content: none; }
+}

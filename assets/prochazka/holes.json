@@ -1,0 +1,1482 @@
+{
+ "map": {
+  "image": "assets/prochazka/map-1m.jpg",
+  "image_hi": "assets/prochazka/map-05m.jpg",
+  "source": "ortho_area_0.5m.jpg (Ortofoto ČR 2025)",
+  "px": [
+   2000,
+   1480
+  ],
+  "m_per_px": 1.0,
+  "origin_sjtsk_nw": [
+   -783250.0,
+   -975100.0
+  ],
+  "note": "map_px = metry od SZ rohu mapy (1 px = 1 m); ortho_025_px = pixel v ortho_course_0.25m.jpg"
+ },
+ "source": "Polohy odečteny z Ortofota ČR 2025 (ČÚZK, CC BY 4.0) podle klubových plánků a ilustrované mapy; délky score card normováno 2. 10. 2022",
+ "holes": [
+  {
+   "n": 1,
+   "par": 4,
+   "hcp": 11,
+   "m": {
+    "white": 324,
+    "yellow": 286,
+    "blue": 266,
+    "red": 254
+   },
+   "measured_m": 262,
+   "diff_pct": -19.0,
+   "approx": false,
+   "note": "odpaliště podle vlastníka 5. 12. 2026; green s bunkery vlevo a vpředu jistý; odpaliště u klubovny západně od budovy odhadem (linie o ~11 % kratší)",
+   "text": "První jamka je tradičně „zahřívací“ a je navržena tak, aby se hráč připravil a rozehrál. Green je na dostřel po 170 metrech a hráč může volit mezi strategicky spolehlivým bogey nebo riskantní hrou přes bunkery, která vyžaduje technicky dokonalý úder. Jak říká Jiří Bubla, je to technicky zajímavý začátek, který ukazuje strategii celého designu hřiště.",
+   "plan": "assets/prochazka/holes/jamka-01-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-01-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      1393,
+      409
+     ],
+     "ortho_025_px": [
+      4572,
+      1636
+     ],
+     "sjtsk": [
+      -781857.0,
+      -975509.0
+     ],
+     "wgs84": [
+      50.638898,
+      13.744312
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      1378,
+      295
+     ],
+     "ortho_025_px": [
+      4512,
+      1180
+     ],
+     "sjtsk": [
+      -781872.0,
+      -975395.0
+     ],
+     "wgs84": [
+      50.639892,
+      13.743868
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      1405,
+      150
+     ],
+     "ortho_025_px": [
+      4620,
+      600
+     ],
+     "sjtsk": [
+      -781845.0,
+      -975250.0
+     ],
+     "wgs84": [
+      50.641217,
+      13.743948
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "par": 5,
+   "hcp": 9,
+   "m": {
+    "white": 464,
+    "yellow": 439,
+    "blue": 421,
+    "red": 398
+   },
+   "measured_m": 434,
+   "diff_pct": -6.4,
+   "approx": false,
+   "note": "odpaliště podle vlastníka 5. 12. 2026; odpaliště na východním konci pásu, fairway s bunkerem uprostřed, green na západě",
+   "text": "Druhá jamka, daná přírodou, byla upravena jen v posledních 100 metrech pro umístění greenu s působivým výhledem. První rána může být běžný slice, ale hráč musí mířit tak, aby se vyhnul lesu. Jamka aspiruje na jednu z nejhezčích par 5 v republice díky své přírodní scenérii a strategickým možnostem.",
+   "plan": "assets/prochazka/holes/jamka-02-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-02-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      1394,
+      122
+     ],
+     "ortho_025_px": [
+      4576,
+      488
+     ],
+     "sjtsk": [
+      -781856.0,
+      -975222.0
+     ],
+     "wgs84": [
+      50.641452,
+      13.743737
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      1250,
+      118
+     ],
+     "ortho_025_px": [
+      4000,
+      472
+     ],
+     "sjtsk": [
+      -782000.0,
+      -975218.0
+     ],
+     "wgs84": [
+      50.641299,
+      13.741714
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      1130,
+      122
+     ],
+     "ortho_025_px": [
+      3520,
+      488
+     ],
+     "sjtsk": [
+      -782120.0,
+      -975222.0
+     ],
+     "wgs84": [
+      50.641107,
+      13.740044
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      1050,
+      135
+     ],
+     "ortho_025_px": [
+      3200,
+      540
+     ],
+     "sjtsk": [
+      -782200.0,
+      -975235.0
+     ],
+     "wgs84": [
+      50.640887,
+      13.738952
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      962,
+      150
+     ],
+     "ortho_025_px": [
+      2848,
+      600
+     ],
+     "sjtsk": [
+      -782288.0,
+      -975250.0
+     ],
+     "wgs84": [
+      50.640639,
+      13.737752
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "par": 3,
+   "hcp": 7,
+   "m": {
+    "white": 151,
+    "yellow": 143,
+    "blue": 125,
+    "red": 119
+   },
+   "measured_m": 121,
+   "diff_pct": -20.2,
+   "approx": false,
+   "note": "odpaliště podle vlastníka 5. 12. 2026; par 3, odpaliště u cesty, green s bunkerem vpravo vpředu",
+   "text": "Trojka je par 3 s relativně krátkou dráhou a diagonálním greenem. Pokud si nejste stoprocentně jisti, neměli byste hrát přímo na jamku, ale do jiné části greenu, což vás připraví na středně dlouhý až dlouhý první putt. Green je dostatečně široký a hluboký, aby míček udržel. Strom vlevo a bunker před greenem vpravo dělá jamku zajímavou.",
+   "plan": "assets/prochazka/holes/jamka-03-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-03-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      958,
+      214
+     ],
+     "ortho_025_px": [
+      2832,
+      856
+     ],
+     "sjtsk": [
+      -782292.0,
+      -975314.0
+     ],
+     "wgs84": [
+      50.640064,
+      13.737827
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      1075,
+      243
+     ],
+     "ortho_025_px": [
+      3300,
+      972
+     ],
+     "sjtsk": [
+      -782175.0,
+      -975343.0
+     ],
+     "wgs84": [
+      50.639959,
+      13.739523
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "par": 4,
+   "hcp": 5,
+   "m": {
+    "white": 361,
+    "yellow": 349,
+    "blue": 320,
+    "red": 293
+   },
+   "measured_m": 302,
+   "diff_pct": -16.4,
+   "approx": false,
+   "note": "odpaliště podle vlastníka 5. 12. 2026; odpaliště u cesty na severozápadě, fairway mýtinou k jihovýchodu, green u jezírka",
+   "text": "Čtvrtá jamka je náročný par 4. Během výstavby bylo využito spodní vody k vytvoření krásného jezírka, které představuje technický oříšek pro bogey postup. Původní design obsahoval dvojitou fairway a možnost heroického přestřelu, ale při realizaci se od těchto charakteristik upustilo.",
+   "plan": "assets/prochazka/holes/jamka-04-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-04-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      859,
+      415
+     ],
+     "ortho_025_px": [
+      2436,
+      1660
+     ],
+     "sjtsk": [
+      -782391.0,
+      -975515.0
+     ],
+     "wgs84": [
+      50.638147,
+      13.736856
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      950,
+      515
+     ],
+     "ortho_025_px": [
+      2800,
+      2060
+     ],
+     "sjtsk": [
+      -782300.0,
+      -975615.0
+     ],
+     "wgs84": [
+      50.637376,
+      13.738334
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      1108,
+      568
+     ],
+     "ortho_025_px": [
+      3432,
+      2272
+     ],
+     "sjtsk": [
+      -782142.0,
+      -975668.0
+     ],
+     "wgs84": [
+      50.637111,
+      13.740653
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "par": 4,
+   "hcp": 13,
+   "m": {
+    "white": 329,
+    "yellow": 319,
+    "blue": 289,
+    "red": 256
+   },
+   "measured_m": 287,
+   "diff_pct": -12.9,
+   "approx": false,
+   "note": "odpaliště podle vlastníka 5. 12. 2026; green a fairway s bunkery jisté; odpaliště východně od greenu 4 odhadem",
+   "text": "Pátá jamka je přepracovaná původní čtyřka s přidanými bunkery před greenem, které ztěžují výběr hole. Vyvýšené okraje bunkrů vytvářejí iluzi, že vlajka je těsně za nimi, což není pravda. Odpaliště bylo posunuto o 15–20 metrů dozadu, aby se do hry dostal strom vpravo a hráči mířili první ránu správně na fairway.",
+   "plan": "assets/prochazka/holes/jamka-05-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-05-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      1154,
+      611
+     ],
+     "ortho_025_px": [
+      3616,
+      2444
+     ],
+     "sjtsk": [
+      -782096.0,
+      -975711.0
+     ],
+     "wgs84": [
+      50.636789,
+      13.741384
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      1095,
+      690
+     ],
+     "ortho_025_px": [
+      3380,
+      2760
+     ],
+     "sjtsk": [
+      -782155.0,
+      -975790.0
+     ],
+     "wgs84": [
+      50.636009,
+      13.740721
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      1010,
+      718
+     ],
+     "ortho_025_px": [
+      3040,
+      2872
+     ],
+     "sjtsk": [
+      -782240.0,
+      -975818.0
+     ],
+     "wgs84": [
+      50.635649,
+      13.73959
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      912,
+      727
+     ],
+     "ortho_025_px": [
+      2648,
+      2908
+     ],
+     "sjtsk": [
+      -782338.0,
+      -975827.0
+     ],
+     "wgs84": [
+      50.635441,
+      13.738238
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "par": 5,
+   "hcp": 1,
+   "m": {
+    "white": 526,
+    "yellow": 457,
+    "blue": 448,
+    "red": 435
+   },
+   "measured_m": 441,
+   "diff_pct": -16.1,
+   "approx": false,
+   "note": "odpaliště podle vlastníka 5. 12. 2026; fairway jižně od lesa, green u zarostlého jezírka na západě",
+   "text": "Šestá jamka bývala jedním z nejtěžších parů 5 v republice, což bylo nefér pro většinu hráčů. Úpravou prostoru 100 metrů od greenu se stala přátelštější, aniž by ztratila na své náročnosti, a umožňuje rozumný postup pro bogey. Nová odpaliště poskytují adekvátní výzvu i pro ženy a mládež. Špičkoví hráči mohou atakovat green druhou ranou.",
+   "plan": "assets/prochazka/holes/jamka-06-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-06-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      790,
+      827
+     ],
+     "ortho_025_px": [
+      2160,
+      3308
+     ],
+     "sjtsk": [
+      -782460.0,
+      -975927.0
+     ],
+     "wgs84": [
+      50.634392,
+      13.736737
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      670,
+      808
+     ],
+     "ortho_025_px": [
+      1680,
+      3232
+     ],
+     "sjtsk": [
+      -782580.0,
+      -975908.0
+     ],
+     "wgs84": [
+      50.634404,
+      13.73502
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      490,
+      845
+     ],
+     "ortho_025_px": [
+      960,
+      3380
+     ],
+     "sjtsk": [
+      -782760.0,
+      -975945.0
+     ],
+     "wgs84": [
+      50.63384,
+      13.732579
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      360,
+      805
+     ],
+     "ortho_025_px": [
+      440,
+      3220
+     ],
+     "sjtsk": [
+      -782890.0,
+      -975905.0
+     ],
+     "wgs84": [
+      50.634026,
+      13.730678
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "par": 4,
+   "hcp": 17,
+   "m": {
+    "white": 285,
+    "yellow": 279,
+    "blue": 260,
+    "red": 253
+   },
+   "measured_m": 258,
+   "diff_pct": -9.5,
+   "approx": true,
+   "note": "odpaliště u jezírka, fairway s bunkery vlevo, druhá rána přes potok a cestu ke greenu u rybníka Dub; zadní odpaliště nevidět",
+   "text": "Sedmička, považovaná za šťastné číslo, je technická a roztomilá jamka vyžadující jemnou a přesnou hru. První rána není dlouhá, druhá se hraje přes potok Bouřlivec na břeh rybníka Dub. Green je umístěn v březovém háji, jehož bílé kmeny kontrastují s tmavým pozadím vody, což vytváří jeden z nejhezčích pohledů v celém resortu.",
+   "plan": "assets/prochazka/holes/jamka-07-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-07-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      335,
+      840
+     ],
+     "ortho_025_px": [
+      340,
+      3360
+     ],
+     "sjtsk": [
+      -782915.0,
+      -975940.0
+     ],
+     "wgs84": [
+      50.633682,
+      13.730401
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      455,
+      950
+     ],
+     "ortho_025_px": [
+      820,
+      3800
+     ],
+     "sjtsk": [
+      -782795.0,
+      -976050.0
+     ],
+     "wgs84": [
+      50.63286,
+      13.732305
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      457,
+      1045
+     ],
+     "ortho_025_px": [
+      828,
+      4180
+     ],
+     "sjtsk": [
+      -782793.0,
+      -976145.0
+     ],
+     "wgs84": [
+      50.632018,
+      13.732528
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "par": 4,
+   "hcp": 3,
+   "m": {
+    "white": 379,
+    "yellow": 368,
+    "blue": 358,
+    "red": 288
+   },
+   "measured_m": 368,
+   "diff_pct": -2.9,
+   "approx": false,
+   "note": "odpaliště u rybníka, green s bunkerem vlevo",
+   "text": "Osmé odpaliště skrývá nejtěžší první ránu. Druhá polovina jamky, původně šestka, zachovává starou fairway a green, ale hraje se pod jiným úhlem. Potok Bouřlivec nabízí více herních variant podle technických možností hráče. Riskantnější hráči míří více doprava, blíže ke greenu, ale i malá chyba může skončit míčkem ve vodě.",
+   "plan": "assets/prochazka/holes/jamka-08-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-08-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      505,
+      1046
+     ],
+     "ortho_025_px": [
+      1020,
+      4184
+     ],
+     "sjtsk": [
+      -782745.0,
+      -976146.0
+     ],
+     "wgs84": [
+      50.632072,
+      13.733202
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      700,
+      950
+     ],
+     "ortho_025_px": [
+      1800,
+      3800
+     ],
+     "sjtsk": [
+      -782550.0,
+      -976050.0
+     ],
+     "wgs84": [
+      50.63318,
+      13.735731
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      846,
+      913
+     ],
+     "ortho_025_px": [
+      2384,
+      3652
+     ],
+     "sjtsk": [
+      -782404.0,
+      -976013.0
+     ],
+     "wgs84": [
+      50.6337,
+      13.737697
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "par": 3,
+   "hcp": 15,
+   "m": {
+    "white": 153,
+    "yellow": 140,
+    "blue": 122,
+    "red": 115
+   },
+   "measured_m": 114,
+   "diff_pct": -25.2,
+   "approx": false,
+   "note": "odpaliště podle vlastníka 5. 12. 2026; par 3 lesním průsekem; green s bunkery jistý, odpaliště v průseku u cesty odhadem",
+   "text": "Závěr první devítky je vyřezán v lese. Rána má 150 metrů a hraje se z vyvýšených odpališť. Posledních 20 metrů jamky už není chráněno stromy, takže často hraje roli protivítr zleva. Na odpalištích je ticho, ale 25 metrů před greenem vstoupíte do větrného tunelu. Bunker před greenem je o „dvě hole blíže“ kvůli očekávané síle větru.",
+   "plan": "assets/prochazka/holes/jamka-09-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-09-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      919,
+      867
+     ],
+     "ortho_025_px": [
+      2676,
+      3468
+     ],
+     "sjtsk": [
+      -782331.0,
+      -975967.0
+     ],
+     "wgs84": [
+      50.634205,
+      13.738624
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      1028,
+      832
+     ],
+     "ortho_025_px": [
+      3112,
+      3328
+     ],
+     "sjtsk": [
+      -782222.0,
+      -975932.0
+     ],
+     "wgs84": [
+      50.634659,
+      13.740076
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "par": 5,
+   "hcp": 12,
+   "m": {
+    "white": 465,
+    "yellow": 456,
+    "blue": 385,
+    "red": 342
+   },
+   "measured_m": 451,
+   "diff_pct": -3.0,
+   "approx": false,
+   "note": "podél rybníka Dub, green na jeho východním břehu",
+   "text": "Desítka je plnohodnotný par 5, kde první rána do svahu vyžaduje přesnost mezi bunkrem vlevo a vegetací vpravo. Podle vzdálenosti první rány jsou možné 3 strategické varianty druhé rány. Ti nejlepší jí mohou hrát přes rybník, mimo fairway, která je podél rybníka obtížná na vzdálenost i směr. Nepřesná druhá rána se může vymstít.",
+   "plan": "assets/prochazka/holes/jamka-10-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-10-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      912,
+      1004
+     ],
+     "ortho_025_px": [
+      2648,
+      4016
+     ],
+     "sjtsk": [
+      -782338.0,
+      -976104.0
+     ],
+     "wgs84": [
+      50.632977,
+      13.738807
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      670,
+      1090
+     ],
+     "ortho_025_px": [
+      1680,
+      4360
+     ],
+     "sjtsk": [
+      -782580.0,
+      -976190.0
+     ],
+     "wgs84": [
+      50.631896,
+      13.735599
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      490,
+      1163
+     ],
+     "ortho_025_px": [
+      960,
+      4652
+     ],
+     "sjtsk": [
+      -782760.0,
+      -976263.0
+     ],
+     "wgs84": [
+      50.631011,
+      13.733232
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "par": 3,
+   "hcp": 8,
+   "m": {
+    "white": 193,
+    "yellow": 174,
+    "blue": 137,
+    "red": 120
+   },
+   "measured_m": 165,
+   "diff_pct": -14.8,
+   "approx": false,
+   "note": "odpaliště podle vlastníka 5. 12. 2026; par 3 od cesty, největší green s bunkerem vpředu",
+   "text": "Jedenáctka je nejdelší par 3 na hřišti s největším greenem. Alan Babický se pokusil vytvořit co nejrovnější green, což umožňuje okamžitě vidět, zda byla rána technicky správná. Za greenem jsou dvě malé vodní překážky, které vznikly kvůli melioraci.",
+   "plan": "assets/prochazka/holes/jamka-11-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-11-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      524,
+      1206
+     ],
+     "ortho_025_px": [
+      1096,
+      4824
+     ],
+     "sjtsk": [
+      -782726.0,
+      -976306.0
+     ],
+     "wgs84": [
+      50.630673,
+      13.733796
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      612,
+      1345
+     ],
+     "ortho_025_px": [
+      1448,
+      5380
+     ],
+     "sjtsk": [
+      -782638.0,
+      -976445.0
+     ],
+     "wgs84": [
+      50.629552,
+      13.735312
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "par": 4,
+   "hcp": 10,
+   "m": {
+    "white": 370,
+    "yellow": 331,
+    "blue": 316,
+    "red": 297
+   },
+   "measured_m": 364,
+   "diff_pct": -1.6,
+   "approx": false,
+   "note": "odpaliště u konce cesty v lese, fairway mezi pásy vysoké trávy, green s bunkerem vlevo vpředu",
+   "text": "Dvanáctka je technicky náročná s bunkery na první a druhé ráně. Průstřel z lesa vede na úbočí a do hry vstupuje vítr. Ránu je třeba zahrát na vyvýšenou levou stranu pro nejsnazší přístup na green. Pro rekreační hráče je to jamka na tři rány, zatímco druhá rána na green je pro pokročilé velmi obtížná.",
+   "plan": "assets/prochazka/holes/jamka-12-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-12-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      655,
+      1325
+     ],
+     "ortho_025_px": [
+      1620,
+      5300
+     ],
+     "sjtsk": [
+      -782595.0,
+      -976425.0
+     ],
+     "wgs84": [
+      50.629786,
+      13.735873
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      732,
+      1180
+     ],
+     "ortho_025_px": [
+      1928,
+      4720
+     ],
+     "sjtsk": [
+      -782518.0,
+      -976280.0
+     ],
+     "wgs84": [
+      50.631177,
+      13.736651
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      892,
+      1060
+     ],
+     "ortho_025_px": [
+      2568,
+      4240
+     ],
+     "sjtsk": [
+      -782358.0,
+      -976160.0
+     ],
+     "wgs84": [
+      50.632453,
+      13.738642
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "par": 4,
+   "hcp": 2,
+   "m": {
+    "white": 369,
+    "yellow": 341,
+    "blue": 265,
+    "red": 243
+   },
+   "measured_m": 337,
+   "diff_pct": -8.7,
+   "approx": false,
+   "note": "odpaliště podle vlastníka 5. 12. 2026; fairway s biozónou a green u vody jisté; nejzadnější odpaliště u smyčky cesty odhadem",
+   "text": "Třináctka je malebná a náročná, s první ranou vyžadující prostřelení patnáctimetrového průseku ve stromech. Dominantou jamky je biozóna ve středu fairwaye, která činí jamku strategicky náročnou. Členitý green je zasunutý do lesa, blízko vodní plochy, a krátká rána zde nezaručuje snadný putt.",
+   "plan": "assets/prochazka/holes/jamka-13-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-13-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      933,
+      1041
+     ],
+     "ortho_025_px": [
+      2732,
+      4164
+     ],
+     "sjtsk": [
+      -782317.0,
+      -976141.0
+     ],
+     "wgs84": [
+      50.632676,
+      13.739177
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      875,
+      1160
+     ],
+     "ortho_025_px": [
+      2500,
+      4640
+     ],
+     "sjtsk": [
+      -782375.0,
+      -976260.0
+     ],
+     "wgs84": [
+      50.631541,
+      13.73861
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      850,
+      1255
+     ],
+     "ortho_025_px": [
+      2400,
+      5020
+     ],
+     "sjtsk": [
+      -782400.0,
+      -976355.0
+     ],
+     "wgs84": [
+      50.630664,
+      13.738456
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      780,
+      1335
+     ],
+     "ortho_025_px": [
+      2120,
+      5340
+     ],
+     "sjtsk": [
+      -782470.0,
+      -976435.0
+     ],
+     "wgs84": [
+      50.629861,
+      13.737641
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "par": 3,
+   "hcp": 18,
+   "m": {
+    "white": 184,
+    "yellow": 169,
+    "blue": 153,
+    "red": 136
+   },
+   "measured_m": 181,
+   "diff_pct": -1.5,
+   "approx": false,
+   "note": "par 3, odpaliště u konce cesty, green s bunkery po stranách",
+   "text": "Čtrnáctka je obtížný a půvabný par 3 s odpališti ve tvaru vějíře, přinášejícími různé úhly na green. Těžká první rána, skloněný green, hluboký bunker vlevo a vpředu, a vodní překážka vpravo. Okolí je obtížně čitelné, což může hráče zmást a způsobit přestřelení greenu.",
+   "plan": "assets/prochazka/holes/jamka-14-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-14-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      940,
+      1372
+     ],
+     "ortho_025_px": [
+      2760,
+      5488
+     ],
+     "sjtsk": [
+      -782310.0,
+      -976472.0
+     ],
+     "wgs84": [
+      50.629741,
+      13.739955
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      1055,
+      1232
+     ],
+     "ortho_025_px": [
+      3220,
+      4928
+     ],
+     "sjtsk": [
+      -782195.0,
+      -976332.0
+     ],
+     "wgs84": [
+      50.631136,
+      13.741275
+     ]
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "par": 5,
+   "hcp": 4,
+   "m": {
+    "white": 491,
+    "yellow": 437,
+    "blue": 406,
+    "red": 359
+   },
+   "measured_m": 487,
+   "diff_pct": -0.9,
+   "approx": true,
+   "note": "fairway a green s bunkery vpředu jisté; nejzadnější odpaliště odhadem",
+   "text": "Patnáctka je náročný par 5 s rozsáhlým prostorem, který ztěžuje orientaci. První rána musí být přesná, aby se hráč vyhnul překážkám. Druhá rána je klíčová a musí přesně dopadnout za vodní překážku, strom a hluboký bunker. Za vyvýšeným greenem, viditelným z místa odpalu 2. rány, číhá prudký svah do vodní překážky.",
+   "plan": "assets/prochazka/holes/jamka-15-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-15-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      950,
+      1305
+     ],
+     "ortho_025_px": [
+      2800,
+      5220
+     ],
+     "sjtsk": [
+      -782300.0,
+      -976405.0
+     ],
+     "wgs84": [
+      50.63035,
+      13.739957
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      1010,
+      1080
+     ],
+     "ortho_025_px": [
+      3040,
+      4320
+     ],
+     "sjtsk": [
+      -782240.0,
+      -976180.0
+     ],
+     "wgs84": [
+      50.632429,
+      13.740334
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      1050,
+      1040
+     ],
+     "ortho_025_px": [
+      3200,
+      4160
+     ],
+     "sjtsk": [
+      -782200.0,
+      -976140.0
+     ],
+     "wgs84": [
+      50.632837,
+      13.740811
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      1172,
+      885
+     ],
+     "ortho_025_px": [
+      3688,
+      3540
+     ],
+     "sjtsk": [
+      -782078.0,
+      -975985.0
+     ],
+     "wgs84": [
+      50.634375,
+      13.742199
+     ]
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "par": 3,
+   "hcp": 14,
+   "m": {
+    "white": 201,
+    "yellow": 179,
+    "blue": 157,
+    "red": 119
+   },
+   "measured_m": 199,
+   "diff_pct": -1.2,
+   "approx": false,
+   "note": "par 3 přes potok Bouřlivec, odpaliště u cesty, kulatý green s bunkery",
+   "text": "Šestnáctka, původní sedmá jamka, je středně obtížná pro rekreační hráče, s výzvou ve výběru hole kvůli lesnímu terénu a otevřenému prostranství. Pro soutěžní hráče je složitější kvůli hraniční délce. Potok Bouřlivec a místní raritní bunker přidávají na zajímavosti.",
+   "plan": "assets/prochazka/holes/jamka-16-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-16-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      1045,
+      972
+     ],
+     "ortho_025_px": [
+      3180,
+      3888
+     ],
+     "sjtsk": [
+      -782205.0,
+      -976072.0
+     ],
+     "wgs84": [
+      50.633436,
+      13.740601
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      1112,
+      785
+     ],
+     "ortho_025_px": [
+      3448,
+      3140
+     ],
+     "sjtsk": [
+      -782138.0,
+      -975885.0
+     ],
+     "wgs84": [
+      50.635186,
+      13.741154
+     ]
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "par": 5,
+   "hcp": 16,
+   "m": {
+    "white": 445,
+    "yellow": 442,
+    "blue": 372,
+    "red": 345
+   },
+   "measured_m": 444,
+   "diff_pct": -0.3,
+   "approx": false,
+   "note": "odpaliště podle vlastníka 5. 12. 2026; dlouhý pás od jihu k severu, linie po středu fairwaye, bunkery u greenu",
+   "text": "Následující sedmnáctá jamka je velmi přehledný, krátký a nekomplikovaný par 5. Penalizační jamka par excellence přesně dle definice. Vpravo i vlevo vodní překážka víceméně po celé délce. Dobrý hráč se dostane dvěma ranami na green a má šanci na birdie před těžkou poslední jamkou.",
+   "plan": "assets/prochazka/holes/jamka-17-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-17-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      1224,
+      760
+     ],
+     "ortho_025_px": [
+      3896,
+      3040
+     ],
+     "sjtsk": [
+      -782026.0,
+      -975860.0
+     ],
+     "wgs84": [
+      50.635555,
+      13.742669
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      1195,
+      600
+     ],
+     "ortho_025_px": [
+      3780,
+      2400
+     ],
+     "sjtsk": [
+      -782055.0,
+      -975700.0
+     ],
+     "wgs84": [
+      50.63694,
+      13.741935
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      1185,
+      470
+     ],
+     "ortho_025_px": [
+      3740,
+      1880
+     ],
+     "sjtsk": [
+      -782065.0,
+      -975570.0
+     ],
+     "wgs84": [
+      50.638084,
+      13.741528
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      1156,
+      322
+     ],
+     "ortho_025_px": [
+      3624,
+      1288
+     ],
+     "sjtsk": [
+      -782094.0,
+      -975422.0
+     ],
+     "wgs84": [
+      50.639362,
+      13.740819
+     ]
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "par": 4,
+   "hcp": 6,
+   "m": {
+    "white": 426,
+    "yellow": 408,
+    "blue": 394,
+    "red": 327
+   },
+   "measured_m": 405,
+   "diff_pct": -4.9,
+   "approx": false,
+   "note": "odpaliště podle vlastníka 5. 12. 2026; dogleg vlevo, jezírko vlevo a green pod klubovnou jisté; odpaliště v průseku severně od greenu 17 odhadem",
+   "text": "Osmnáctka, galantní dogleg s vyvýšeným odpalištěm a fairway stáčející se doleva, je vyvrcholením hřiště. Dlouhý par 4 s obtížnou první ranou a technicky náročnou druhou ranou, která je často vyšší a kratší kvůli svahu. Za greenem se nachází majestátní strom, symbol hřiště. Gratulujeme! Prošli jste všech osmnáct jamek hřiště Barbora.",
+   "plan": "assets/prochazka/holes/jamka-18-plan.jpg",
+   "photo": "assets/prochazka/holes/jamka-18-foto.jpg",
+   "points": [
+    {
+     "kind": "tee",
+     "map_px": [
+      1152,
+      237
+     ],
+     "ortho_025_px": [
+      3608,
+      948
+     ],
+     "sjtsk": [
+      -782098.0,
+      -975337.0
+     ],
+     "wgs84": [
+      50.640113,
+      13.740588
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      1208,
+      330
+     ],
+     "ortho_025_px": [
+      3832,
+      1320
+     ],
+     "sjtsk": [
+      -782042.0,
+      -975430.0
+     ],
+     "wgs84": [
+      50.639359,
+      13.741562
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      1250,
+      420
+     ],
+     "ortho_025_px": [
+      4000,
+      1680
+     ],
+     "sjtsk": [
+      -782000.0,
+      -975520.0
+     ],
+     "wgs84": [
+      50.638613,
+      13.742335
+     ]
+    },
+    {
+     "kind": "bend",
+     "map_px": [
+      1330,
+      478
+     ],
+     "ortho_025_px": [
+      4320,
+      1912
+     ],
+     "sjtsk": [
+      -781920.0,
+      -975578.0
+     ],
+     "wgs84": [
+      50.638202,
+      13.743573
+     ]
+    },
+    {
+     "kind": "green",
+     "map_px": [
+      1422,
+      513
+     ],
+     "ortho_025_px": [
+      4688,
+      2052
+     ],
+     "sjtsk": [
+      -781828.0,
+      -975613.0
+     ],
+     "wgs84": [
+      50.638011,
+      13.744931
+     ]
+    }
+   ]
+  }
+ ]
+}
